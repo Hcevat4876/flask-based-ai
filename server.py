@@ -113,10 +113,10 @@ SEARCH_TRIGGERS = [
     "vizyon", "vizyonda", "tarihi", "tarihte", "çıktı", "girdi", "film", "sinema", 
     "dizi", "fragman", "oyun", "güncelleme", "sürüm", "versiyon", "çıkan",
     "hava durumu", "yağmur", "kar", "deprem", "kandilli", "afad", 
-    "uçak bileti", "sefer", "seferler", "otobüs", "trafik",
+    "uçak bileti", "sefer", "seferler", "otobüs", "trafik", "fiyat", "altın",
     "latest", "current", "today", "now", "news", "who won", "price", 
     "weather", "score", "result", "happened", "update", "when", "release",
-    "crypto", "bitcoin", "stock", "market", "inflation", "rate", "election"
+    "crypto", "bitcoin", "stock", "market", "inflation", "rate", "election", 
 ]
 
 def needs_web_search(query: str) -> bool:
